@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7ff">
+  <title>AI Text Smart — Trợ lý xử lý văn bản thông minh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div class="brand"><span class="brand-mark">✦</span><span>AI TEXT SMART</span></div>
+      <div class="eyebrow">NATURAL LANGUAGE PROCESSING</div>
+      <h1>Trợ lý xử lý văn bản thông minh</h1>
+      <p class="intro">Ứng dụng trí tuệ nhân tạo để đọc hiểu, phân tích và tương tác với văn bản tiếng Việt — nhanh chóng và dễ sử dụng.</p>
+      <span class="tag">SẢN PHẨM THỰC HÀNH • MÔN TRÍ TUỆ NHÂN TẠO</span>
+    </header>
+
+    <section class="workspace">
+      <div class="section-heading">
+        <div><span class="eyebrow">AI WORKSPACE</span><h2>Không gian làm việc NLP</h2></div>
+        <p>Nhập văn bản, chọn tác vụ và xem AI trả kết quả.</p>
+      </div>
+
+      <div class="work-grid">
+        <section class="panel input-panel">
+          <div class="panel-title"><span class="step">01</span><div><h3>Văn bản đầu vào</h3><p>Nội dung bạn muốn AI xử lý</p></div></div>
+          <textarea id="sourceText" placeholder="Nhập hoặc dán văn bản tiếng Việt của bạn tại đây..."></textarea>
+          <div class="input-footer">
+            <span id="counter">0 từ 0 ký tự</span>
+            <div class="small-actions"><button class="text-btn" id="sampleBtn">Dùng văn bản mẫu</button><button class="text-btn muted" id="clearBtn">Xóa nội dung</button></div>
+          </div>
+        </section>
+
+        <section class="panel result-panel">
+          <div class="panel-title"><span class="step violet">02</span><div><h3>Kết quả từ AI</h3><p>Phản hồi sẽ xuất hiện tại đây</p></div></div>
+          <div id="result" class="result-box" aria-live="polite"><div class="empty-icon">✧</div><p>Kết quả sẽ hiển thị ở đây sau khi bạn chọn một chức năng.</p></div>
+          <div class="result-footer"><span id="status"><i class="status-dot"></i>Sẵn sàng xử lý.</span><button class="text-btn" id="copyBtn" disabled>▣ Sao chép kết quả</button></div>
+        </section>
+      </div>
+
+      <section class="task-area">
+        <div class="task-label">CHỌN CHỨC NĂNG</div>
+        <div class="task-grid">
+          <button class="task-card active" data-task="summary"><span class="task-icon">✦</span><strong>Tóm tắt</strong><small>Rút gọn nội dung và giữ lại các ý quan trọng.</small></button>
+          <button class="task-card" data-task="analysis"><span class="task-icon">⌕</span><strong>Phân tích</strong><small>Xác định chủ đề, luận điểm và từ khóa.</small></button>
+          <button class="task-card" data-task="sentiment"><span class="task-icon">♡</span><strong>Cảm xúc</strong><small>Nhận diện sắc thái tích cực, tiêu cực hoặc trung tính.</small></button>
+          <button class="task-card" data-task="proofread"><span class="task-icon">✎</span><strong>Hiệu đính</strong><small>Gợi ý sửa lỗi và diễn đạt rõ ràng hơn.</small></button>
+        </div>
+        <button class="run-btn" id="runBtn"><span>✦</span> Thực hiện bằng AI <span class="arrow">→</span></button>
+      </section>
+
+      <section class="panel qa-panel">
+        <div class="panel-title"><span class="step amber">03</span><div><h3>Hỏi đáp với văn bản</h3><p>Đặt câu hỏi về đoạn văn phía trên. AI sẽ trả lời dựa trên nội dung được cung cấp.</p></div></div>
+        <form id="questionForm" class="question-row">
+          <input id="question" type="text" placeholder="Ví dụ: Nội dung chính của văn bản là gì?">
+          <button type="submit" id="askBtn">Gửi câu hỏi <span>→</span></button>
+        </form>
+        <div id="answer" class="answer-box">Câu trả lời sẽ xuất hiện tại đây.</div>
+      </section>
+    </section>
+
+    <section class="feature-grid">
+      <article class="feature"><span>📝</span><h3>Tóm tắt</h3><p>Rút gọn nội dung và giữ lại các ý quan trọng.</p></article>
+      <article class="feature"><span>🔎</span><h3>Phân tích</h3><p>Xác định chủ đề, luận điểm và từ khóa.</p></article>
+      <article class="feature"><span>💭</span><h3>Cảm xúc</h3><p>Nhận diện sắc thái tích cực, tiêu cực hoặc trung tính.</p></article>
+      <article class="feature"><span>✍️</span><h3>Hiệu đính</h3><p>Gợi ý sửa lỗi và diễn đạt rõ ràng hơn.</p></article>
+    </section>
+
+    <footer><strong>Lưu ý:</strong> Website gửi văn bản đến dịch vụ Gemini để xử lý khi người dùng bấm nút. Không nhập thông tin cá nhân, bí mật hoặc tài liệu nhạy cảm. Nội dung do AI tạo có thể chưa chính xác; hãy kiểm tra lại trước khi sử dụng.<div class="copyright">AI TEXT SMART • Sản phẩm minh họa xử lý ngôn ngữ tự nhiên</div></footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
