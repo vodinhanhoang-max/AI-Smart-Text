@@ -48,7 +48,7 @@ app.post("/api/process", async (req, res) => {
         body: JSON.stringify({
           contents: [{ role: "user", parts: [{ text: instruction }] }],
           generationConfig: { temperature: task === "sentiment" ? 0.2 : 0.4, maxOutputTokens: 600, thinkingConfig: { thinkingBudget: 0 } }
-      }
+      })
     );
 
     const data = await response.json();
